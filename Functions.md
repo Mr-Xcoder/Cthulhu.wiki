@@ -34,3 +34,5 @@ Function|Description
 `ﬁ`|Checks if **A** is in the Fibonacci sequence
 `ﬂ`|Returns the **A**th Fibonacci number (0-indexed)
 `ƒ`|Returns the first **A** Fibonacci numbers (0-indexed)
+`…`|Range from x to y.
+`@`|Find value at a 0-based index in a list.
