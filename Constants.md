@@ -1,5 +1,3 @@
-# Constants
-
 ### Numerical Constants
 
 Since this is a number-manipulation esolang, it needs lots of numerical constants. Here is a list of predefined values:
