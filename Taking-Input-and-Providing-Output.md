@@ -1,5 +1,3 @@
-# Input and Output Documentation
-
 ### Taking Input
   
 The reasons for taking user input may vary, and Cthulhu offers support for each of the situations, providing 3 useful ways of taking input:
