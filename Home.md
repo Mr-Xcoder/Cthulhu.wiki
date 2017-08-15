@@ -2,4 +2,4 @@ Welcome to the Cthulhu wiki!
 
 ---
 
-Cthulhu is a new number-manipulation golfing language. See the docs for more details.
+Cthulhu is a brand new number-manipulation golfing language. Here you will find the relevant documentation.
