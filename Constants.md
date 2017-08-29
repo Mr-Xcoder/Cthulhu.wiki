@@ -1,4 +1,4 @@
-### Numerical Constants
+### Numerical Constants (Note that all the symbols will be changed)
 
 Since this is a number-manipulation esolang, it needs lots of numerical constants. Here is a list of predefined values:
 
